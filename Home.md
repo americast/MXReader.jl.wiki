@@ -14,8 +14,6 @@ The package was tested in presence of the following:
 * JSON 0.8.3
 * BinDeps 0.4.7
 * Compat 0.9.5
-* MXNet 0.2.1
-> Work in progress to remove the last dependency in branch `nomxnet`. Solution is expected soon.
 
 The package requires the presence of [MXNet shared C++ library](http://mxnet.io/get_started/ubuntu_setup.html#standard-installation). It would be automatically installed if not present during installation.
 
